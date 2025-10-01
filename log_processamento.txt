@@ -1,0 +1,19 @@
+[2025-09-29 21:47:15] - Processa,emto concluído com sucesso. Total de vendas: R$1421.35
+[2025-09-29 21:47:27] - Processa,emto concluído com sucesso. Total de vendas: R$1421.35
+[2025-09-29 22:12:52] [SUCESSO] - Processamento concluído. Total de vendas: R$ 1421.35
+[2025-09-29 22:13:10] [SUCESSO] - Processamento concluído. Total de vendas: R$ 1421.35
+[2025-09-29 22:13:47] [ERRO] - Arquivo 'vendas_diariasS.csv' não foi encontrado.
+[2025-09-29 22:14:02] [SUCESSO] - Processamento concluído. Total de vendas: R$ 1421.35
+[2025-10-01 01:49:49] [SUCESSO] - Processamento concluído. Total de vendas: R$ 1421.35
+[2025-10-01 01:49:53] [SUCESSO] - E-mail de resumo enviado com sucesso.
+[2025-10-01 02:01:43] [SUCESSO] - Processamento concluído. Total: R$ 1421.35
+[2025-10-01 02:01:44] [SUCESSO] - Gráfico de vendas salvo em 'relatorio_vendas.png'.
+[2025-10-01 02:01:48] [SUCESSO] - E-mail de resumo enviado com sucesso (com anexo).
+[2025-10-01 20:15:27] [SUCESSO] - Processamento concluído. Total: R$ 1421.35
+[2025-10-01 20:15:28] [SUCESSO] - Gráfico de vendas salvo em 'relatorio_vendas.png'.
+[2025-10-01 20:15:31] [SUCESSO] - E-mail de resumo enviado com sucesso (com anexo).
+[2025-10-01 20:15:31] [SUCESSO] - Processamento concluído. Total: R$ 1421.35
+[2025-10-01 20:15:31] [SUCESSO] - Gráfico de vendas salvo em 'relatorio_vendas.png'.
+[2025-10-01 20:15:34] [SUCESSO] - E-mail de resumo enviado com sucesso (com anexo).
+[2025-10-01 20:16:19] [SUCESSO] - Processamento concluído. Total de vendas: R$ 1421.35
+[2025-10-01 20:16:22] [SUCESSO] - E-mail de resumo enviado com sucesso.
